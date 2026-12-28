@@ -1,0 +1,19 @@
+.logo,
+.drawing {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-accent);
+}
+
+.logo {
+  fill: currentcolor;
+}
+
+.drawing {
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

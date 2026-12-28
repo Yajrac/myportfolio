@@ -1,0 +1,79 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  max-width: var(--page-width);
+  margin-inline: auto;
+  padding: 0.75rem var(--space-md);
+}
+
+.brand {
+  margin-right: auto;
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menuButton {
+  padding: 0.5rem;
+  border: 1px solid var(--color-control);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  cursor: pointer;
+}
+
+.links {
+  display: none;
+}
+
+.open {
+  position: absolute;
+  inset: 100% 0 auto;
+  display: block;
+  padding: var(--space-xs) var(--space-md);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.link {
+  display: block;
+  padding: 0.625rem 0;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.theme {
+  padding-block: 0.625rem;
+}
+
+@media (width >= 50rem) {
+  .menuButton {
+    display: none;
+  }
+
+  .links {
+    position: static;
+    display: flex;
+    gap: var(--space-md);
+    align-items: center;
+    padding: 0;
+    border: 0;
+  }
+
+  .theme {
+    padding: 0;
+  }
+}

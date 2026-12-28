@@ -1,0 +1,40 @@
+.ring,
+.tap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.ring::before {
+  content: "";
+  position: absolute;
+  width: 2rem;
+  height: 2rem;
+  margin: -1rem;
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+  opacity: 0;
+  transition:
+    transform 0.2s ease-out,
+    opacity 0.2s ease-out;
+}
+
+.ring[data-state="visible"]::before {
+  opacity: 0.6;
+}
+
+.ring[data-state="active"]::before {
+  opacity: 1;
+  transform: scale(1.5);
+}
+
+.tap {
+  width: 4rem;
+  height: 4rem;
+  margin: -2rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  opacity: 0;
+}

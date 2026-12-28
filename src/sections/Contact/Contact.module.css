@@ -1,0 +1,43 @@
+.layout {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.list {
+  display: grid;
+  gap: var(--space-lg);
+  align-content: start;
+}
+
+.item {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-start;
+}
+
+.label {
+  font-size: var(--text-lg);
+}
+
+.value {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  min-height: 2rem;
+}
+
+.link {
+  overflow-wrap: anywhere;
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+@media (width >= 50rem) {
+  .layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .link {
+    font-size: 1rem;
+  }
+}

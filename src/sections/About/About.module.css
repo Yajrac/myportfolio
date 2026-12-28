@@ -1,0 +1,6 @@
+.text {
+  display: grid;
+  gap: var(--space-sm);
+  max-width: var(--reading-width);
+  font-size: var(--text-lg);
+}

@@ -1,0 +1,27 @@
+.list {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.item {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-start;
+}
+
+.school {
+  font-size: var(--text-xl);
+}
+
+.period {
+  color: var(--color-muted);
+}
+
+.subheading {
+  margin-block: var(--space-xl) var(--space-md);
+  font-size: var(--text-xl);
+}
+
+.certificate {
+  font-size: var(--text-lg);
+}
