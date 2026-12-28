@@ -10,8 +10,8 @@ export const profile = {
     'My work focuses on information systems for local government services: water billing, voter registration and job placement in Pio Duran, Albay.',
     'I work across the whole system, from the database and API to the admin screens, the mobile app and the connected hardware.',
   ],
-  // Put the file in /public, then set this to '/resume.pdf' to show the button.
-  resume: null,
+  // The file is public/resume.pdf. Set this to null to hide the button.
+  resume: '/resume.pdf',
 };
 
 // Optional fields, shown only when filled in: parent (the larger organization), period, tasks (a list of what you did).

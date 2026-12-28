@@ -14,7 +14,8 @@ React portfolio built with Vite and CSS Modules.
 
 | To change | Open |
 | --- | --- |
-| Name, role, summary, education, contacts, resume | `src/data/profile.js` |
+| Name, role, summary, education, contacts, experience | `src/data/profile.js` |
+| Resume text and design | `resume/resume.html` and `resume/resume.css`; print to PDF, then save it as `public/resume.pdf` |
 | Projects | `src/data/projects.js` |
 | Skills | `src/data/skills.js` |
 | Menu links | `src/data/navigation.js` |
