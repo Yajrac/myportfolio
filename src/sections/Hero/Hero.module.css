@@ -1,7 +1,12 @@
+/* Phone and tablet: centered, with a round photo on top. */
 .hero {
+  display: grid;
+  gap: var(--space-md);
+  justify-items: center;
   max-width: var(--page-width);
   margin-inline: auto;
-  padding: var(--space-section) var(--space-md);
+  padding: var(--space-lg) var(--space-md) var(--space-section);
+  text-align: center;
 }
 
 .title {
@@ -22,7 +27,7 @@
 
 .summary {
   max-width: 36rem;
-  margin-block: var(--space-md) var(--space-lg);
+  margin: var(--space-sm) auto var(--space-lg);
   color: var(--color-muted);
   font-size: var(--text-lg);
 }
@@ -31,4 +36,79 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-sm);
+  justify-content: center;
+}
+
+.frame {
+  order: -1;
+  width: 11rem;
+  overflow: hidden;
+  border: 3px solid var(--color-accent);
+  border-radius: 50%;
+}
+
+/* Zooms in on the face, because the full photo is too wide for a small circle. */
+.photo {
+  width: 100%;
+  transform: scale(1.9);
+  transform-origin: 48.5% 0;
+}
+
+@media (width < 30rem) {
+  .actions > * {
+    flex: 1 1 100%;
+  }
+}
+
+/* Desktop: text on the left, full photo on the right. */
+@media (width >= 50rem) {
+  .hero {
+    grid-template-columns: 3fr 2fr;
+    gap: var(--space-lg);
+    place-items: center start;
+    padding-block: var(--space-section);
+    text-align: left;
+  }
+
+  .summary {
+    margin: var(--space-md) 0 var(--space-lg);
+  }
+
+  .actions {
+    justify-content: flex-start;
+  }
+
+  .role {
+    margin-top: 0.15em;
+    font-size: 0.7em;
+  }
+
+  .frame {
+    position: relative;
+    isolation: isolate;
+    order: 0;
+    justify-self: end;
+    width: 100%;
+    max-width: 24rem;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+  }
+
+  /* Solid block behind the photo. */
+  .frame::before {
+    content: "";
+    position: absolute;
+    inset: 1rem -1rem -1rem 1rem;
+    z-index: -1;
+    border-radius: var(--radius);
+    background: var(--color-accent);
+  }
+
+  .photo {
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius);
+    object-fit: cover;
+    transform: none;
+  }
 }

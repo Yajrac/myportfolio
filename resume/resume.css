@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "Plus Jakarta Sans Variable";
+  src: url("../node_modules/@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+}
+
+@page {
+  size: A4;
+  margin: 13mm 16mm;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #0f1b33;
+  font: 9.5pt/1.45 "Plus Jakarta Sans Variable", Arial, sans-serif;
+  font-variant-ligatures: none;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 23pt;
+  line-height: 1.15;
+}
+
+.role {
+  color: #1d4ed8;
+  font-size: 12.5pt;
+  font-weight: 700;
+}
+
+.contact {
+  margin-top: 4pt;
+}
+
+h2 {
+  margin: 11pt 0 5pt;
+  padding-bottom: 2pt;
+  border-bottom: 1pt solid #1d4ed8;
+  font-size: 11.5pt;
+}
+
+h3 {
+  font-size: 10pt;
+}
+
+.entry {
+  margin-bottom: 6pt;
+  break-inside: avoid;
+}
+
+.detail {
+  color: #4a5670;
+}
+
+ul {
+  padding-left: 13pt;
+}

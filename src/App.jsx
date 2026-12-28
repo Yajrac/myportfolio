@@ -1,7 +1,6 @@
 import { Route, Routes } from 'react-router-dom';
 import Footer from './components/Footer/Footer.jsx';
 import Navbar from './components/Navbar/Navbar.jsx';
-import PointerEffect from './components/PointerEffect/PointerEffect.jsx';
 import ScrollManager from './components/ScrollManager/ScrollManager.jsx';
 import Home from './pages/Home/Home.jsx';
 import NotFound from './pages/NotFound/NotFound.jsx';
@@ -23,7 +22,6 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
-      <PointerEffect />
     </>
   );
 }

@@ -1,6 +1,9 @@
+import photo from '../assets/images/profile.webp';
+
 export const profile = {
   name: 'Arjay Caber',
   role: 'Full-Stack Developer',
+  photo: { src: photo, width: 800, height: 800, alt: 'Arjay Caber wearing a black suit and tie' },
   summary:
     'I build web and mobile systems that help local offices replace paper records with tools people can actually use.',
   about: [
