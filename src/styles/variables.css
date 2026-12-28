@@ -12,10 +12,10 @@
 
   --font-body: "Plus Jakarta Sans Variable", system-ui, sans-serif;
   --text-sm: 0.9375rem;
-  --text-lg: 1.1875rem;
-  --text-xl: 1.5rem;
-  --text-2xl: clamp(1.875rem, 1.5rem + 1.6vw, 2.625rem);
-  --text-hero: clamp(2.5rem, 1.6rem + 4.2vw, 4.75rem);
+  --text-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-xl: clamp(1.25rem, 1.125rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.625rem, 1.25rem + 1.7vw, 2.625rem);
+  --text-hero: clamp(2.125rem, 1.15rem + 4.4vw, 4.75rem);
 
   --space-xs: 0.5rem;
   --space-sm: 1rem;
